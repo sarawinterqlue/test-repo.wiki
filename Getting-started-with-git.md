@@ -1,0 +1,1 @@
+Here will be some instructions on how to install git, clone the repo and get started with development.
